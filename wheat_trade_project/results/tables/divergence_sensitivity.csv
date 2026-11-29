@@ -1,0 +1,7 @@
+﻿reporting,panel_minimum_tonnes,panel_count,divergence_count,divergence_above_thresholds_count,median_hhi_change_among_divergent,median_pair_share_change_among_divergent
+importer,250000,64,18,12,-0.0810104040,0.1178355422
+importer,500000,56,16,10,-0.0810104040,0.0892508385
+importer,1000000,38,11,6,-0.0674561247,0.0681853301
+importer_first,250000,64,20,12,-0.0992686121,0.0879778931
+importer_first,500000,56,18,10,-0.0992686121,0.0668987157
+importer_first,1000000,38,12,6,-0.0748505404,0.0642469211
