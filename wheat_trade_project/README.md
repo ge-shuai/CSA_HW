@@ -1,6 +1,6 @@
 # 小麦进口多元化与共同减供暴露
 
-课程汇报采用 2021–2023 年 FAOSTAT 小麦贸易网络。项目包含可复现数据处理、两项主要实验、补充对照和 PowerPoint。 [汇报文件与版本](presentations/README.md) · [主要结果与图表](results/README.md)
+课程汇报采用 2021–2023 年 FAOSTAT 小麦贸易网络。项目包含可复现数据处理、两项主要实验、补充对照和 PowerPoint。 [汇报用稿](presentations/README.md) · [主要结果与图表](results/README.md)
 
 ## 研究设计
 
