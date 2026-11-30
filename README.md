@@ -1,39 +1,20 @@
-# CSA_HW · 小麦进口多元化与共同减供暴露
+# CSA_HW · 小麦贸易网络健壮性预实验
 
-> 2021–2023 年 FAOSTAT 双边小麦贸易网络：从直接暴露到网络吸收。
+本分支只保留 **2010–2024 年小麦贸易网络健壮性预实验**；主分支的小麦进口多元化项目不在本分支。
 
-## 项目入口
+## 入口
 
-| 入口 | 内容 |
-|---|---|
-| [项目说明](wheat_trade_project/README.md) | 研究问题、数据、两项常规实验、网络吸收、复跑方式 |
-| [十页版 PPTX](wheat_trade_project/presentations/小麦进口多元化与共同减供暴露_十页版.pptx) | 最终课堂汇报，10 页，含演讲备注 |
-| [十页版 PDF](wheat_trade_project/presentations/小麦进口多元化与共同减供暴露_十页版.pdf) | 投影/存档版 |
-| [结果说明](wheat_trade_project/results/README.md) | 跨年变化、等量减供、网络吸收结果 |
-| [网络吸收方法](wheat_trade_project/results/absorption/README.md) | 线性规划、吸收率、残余、吸收国 |
-| [动态可视化](wheat_trade_project/results/visuals/) | 三帧动画、2021–2023 演化、吸收条形图 |
+- [项目说明与结论](network_robustness_pre_experiment/README.md)
+- [代码](network_robustness_pre_experiment/code/)
+- [结果表](network_robustness_pre_experiment/results/tables/)
+- [图表](network_robustness_pre_experiment/results/figures/)
+- [事件与政策时间线](network_robustness_pre_experiment/docs/events_policies.md)
 
 ## 核心结论
 
-2021→2022 俄乌进口损失 **11.67 Mt**，网络吸收 **11.51 Mt（98.63%）**，残余 **0.160 Mt**；主要吸收国为法国、阿根廷、印度、巴西、澳大利亚，残余集中在墨西哥与尼加拉瓜。2022→2023 损失 3.36 Mt，吸收 99.01%。
+没有证据表明全球小麦贸易网络在 2010–2024 年变得更健壮。表面上的连边增加主要来自小额边和 2014 年统计覆盖变化；俄乌暴露和进口集中度反而上升。实际损失看起来很小，是因为少数出口国能增产补位，而不是因为进口结构分散。
 
-## 目录
-
-```
-CSA_HW/
-└─ wheat_trade_project/
-   ├─ code/                 # 数据准备、两项实验、网络吸收、绘图
-   ├─ data/                 # source / processed
-   ├─ results/              # tables / figures / absorption / visuals
-   └─ presentations/        # 十页版 PPTX/PDF、构建脚本、30 页归档
-```
-
-## 健壮性预实验（`robustness-pre-experiment` 分支）
-
-2010–2024 年小麦贸易网络的冲击与健壮性预实验，见 [network_robustness_pre_experiment/README.md](network_robustness_pre_experiment/README.md)。
-
-结论：没有证据表明网络在 15 年里变得更健壮。表面上的连边增加主要来自小额边和 2014 年统计覆盖变化；俄乌暴露和进口集中度反而上升。实际损失看起来很小，是因为少数出口国能增产补位，而不是因为进口结构分散。
-
-## USTC 网络拓扑分析
-
-USTC 网站群网络拓扑分析的完整代码、数据、报告与方法手册在独立分支 **`网络拓扑分析归档`**，主分支只保留小麦贸易项目。
+- 对俄乌的标准化压力测试：补不上的比例 **2011 年 22.2% → 2023 年 72.9%**，趋势 **+4.6 个百分点/年（p=0.0005）**。
+- 只看 ≥1,000 吨的边，进口方加权供应商数 **12.2 → 10.8（p=0.013）**，网络密度 **0.046 → 0.040（p=0.004）**。
+- 2022 年俄乌损失 11.7 Mt，实际吸收 **98.6%**；但法国、阿根廷、印度、巴西、澳大利亚五国提供了 **79%** 的出口增量。
+- 俄乌出口越来越集中于土耳其、埃及等替代供应商很少的进口方；暴露国自己也没有分散。

@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.23
+scipy>=1.10
+networkx>=3.2
+matplotlib>=3.7
+pyarrow>=14

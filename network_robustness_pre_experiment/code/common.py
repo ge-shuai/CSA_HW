@@ -27,8 +27,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-REPO = ROOT.parent
-SOURCE = REPO / "wheat_trade_project" / "data" / "source" / "faostat_trade_sample.parquet"
+SOURCE = ROOT / "data" / "source" / "faostat_trade_sample.parquet"
 
 YEARS = list(range(2010, 2025))
 WHEAT_CODE = 15

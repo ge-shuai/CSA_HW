@@ -13,7 +13,7 @@
 
 ## 1. 数据与网络构建
 
-- **来源**：FAOSTAT Detailed Trade Matrix 的精简 Parquet 样本，随主项目放在 `../wheat_trade_project/data/source/faostat_trade_sample.parquet`。
+- **来源**：FAOSTAT Detailed Trade Matrix 的精简 Parquet 样本，已随本目录放在 `data/source/faostat_trade_sample.parquet`。
 - **主口径**：进口方申报（`reported_by == "importer"`）。出口方申报只用于补缺敏感性；原因是 2022–2024 年俄罗斯作为出口方的申报记录缺失，直接用出口方口径会把“数据缺失”误读成“贸易中断”。
 - **范围**：小麦（FAOSTAT item code 15），2010–2024 年，正贸易量，去掉自环。
 - **网络**：每年一张有向加权图，节点为国家/地区，边从出口方指向进口方，权重为吨。
@@ -197,7 +197,7 @@ python code/04_mechanisms.py          # 目的地集中度、进口方响应、�
 python code/05_make_figures.py        # 8 张图
 ```
 
-依赖见主项目 `../wheat_trade_project/requirements.txt`。
+依赖见本目录 `requirements.txt`。
 
 ---
 
@@ -211,6 +211,8 @@ python code/05_make_figures.py        # 8 张图
 | `code/03_robustness.py` | 已实现吸收、标准化压力测试、趋势、事件损坏表 |
 | `code/04_mechanisms.py` | 俄乌目的地集中度、进口方响应、吸收增长集中度 |
 | `code/05_make_figures.py` | 8 张图 |
+| `requirements.txt` | 依赖（pandas、numpy、scipy、networkx、matplotlib、pyarrow） |
+| `data/source/` | 原始 FAOSTAT 精简 Parquet 样本 |
 | `data/networks/` | 两套年度边表（进口方主口径、进口方优先补缺） |
 | `data/processed/` | 年度网络指标、边生灭、冲击扫描 |
 | `results/tables/` | 压力测试、事件吸收、机制表、`summary.json` |
