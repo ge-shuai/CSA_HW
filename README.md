@@ -28,6 +28,12 @@ CSA_HW/
    └─ presentations/        # 十页版 PPTX/PDF、构建脚本、30 页归档
 ```
 
+## 健壮性预实验（`robustness-pre-experiment` 分支）
+
+2010–2024 年小麦贸易网络的冲击与健壮性预实验，见 [network_robustness_pre_experiment/README.md](network_robustness_pre_experiment/README.md)。
+
+结论：没有证据表明网络在 15 年里变得更健壮。表面上的连边增加主要来自小额边和 2014 年统计覆盖变化；俄乌暴露和进口集中度反而上升。实际损失看起来很小，是因为少数出口国能增产补位，而不是因为进口结构分散。
+
 ## USTC 网络拓扑分析
 
 USTC 网站群网络拓扑分析的完整代码、数据、报告与方法手册在独立分支 **`网络拓扑分析归档`**，主分支只保留小麦贸易项目。
