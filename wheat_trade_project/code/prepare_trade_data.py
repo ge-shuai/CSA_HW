@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 
-PROJECT = Path(__file__).resolve().parent
+PROJECT = Path(__file__).resolve().parent.parent
 SOURCE = PROJECT / "data" / "source" / "faostat_trade_sample.parquet"
 SOURCE_SHA256 = "e50e5e3a58bf82f82d77eeffd3301e370f2326c289db12bea6c68979701cfb45"
 YEARS = (2021, 2022, 2023)

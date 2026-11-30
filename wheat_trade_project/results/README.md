@@ -42,3 +42,16 @@
 | [scenario_exposure.csv](tables/scenario_exposure.csv) | 俄乌及规模接近俄乌的出口组合在基准情景下，各进口方的直接减量。 |
 | [scenario_comparisons.csv](tables/scenario_comparisons.csv) | 基准设定下每次比较的两组出口方、名单交集和并集。 |
 | [scenario_sensitivity.csv](tables/scenario_sensitivity.csv) | 按口径、年份与参数设定汇总的名单重合结果。 |
+
+## 5. 新增：已实现网络吸收
+
+用相邻两年的真实俄乌进口损失 \(L_i\)、其他出口国的真实出口增长 \(A_e\)、冲击前一年的贸易边，做线性规划分配，得到吸收率与残余。
+
+| 冲击 | 损失 | 主口径吸收 | 历史新边 | 残余（主口径 / 新边） |
+| --- | ---: | ---: | ---: | ---: |
+| 2021→2022 | 11.67 Mt | 98.63% | 99.48% | 0.160 / 0.061 Mt |
+| 2022→2023 | 3.36 Mt | 99.01% | 100.00% | 0.033 / 0.000 Mt |
+
+2022 年主要吸收国：法国 2.81 Mt、阿根廷 2.23 Mt、印度 1.79 Mt、巴西 1.18 Mt、澳大利亚 0.81 Mt。残余集中在墨西哥（94,750 t）与尼加拉瓜（64,866 t）；损失最大的五个进口方全部被完全吸收。
+
+详细方法、公式、边界与文件见 [results/absorption/README.md](absorption/README.md)。动态图在 [results/visuals/](visuals/)；10 页汇报在 [presentations/](../presentations/)。

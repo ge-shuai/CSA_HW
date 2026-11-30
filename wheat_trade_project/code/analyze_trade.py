@@ -10,7 +10,7 @@ import pandas as pd
 from prepare_trade_data import PANEL_MIN_TONNES, RUSSIA_CODE, YEARS
 
 
-PROJECT = Path(__file__).resolve().parent
+PROJECT = Path(__file__).resolve().parent.parent
 DATA = PROJECT / "data" / "processed"
 REPORTING_FILES = {
     "importer": "trade_edges_importer.csv",
