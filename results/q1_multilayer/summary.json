@@ -1,0 +1,647 @@
+{
+  "supra_graph": {
+    "n_node_layers": 359,
+    "n_edges": 702,
+    "omega": 1.0
+  },
+  "multilayer_top10_mean": [
+    {
+      "label": "N1",
+      "present": 11,
+      "pr_mean": 0.012231383309417585,
+      "rank_mean": 1,
+      "rank_sum": 1,
+      "full_rank": 1,
+      "max_share": 0.12883407934679875,
+      "layer_entropy": 0.9819830241106712
+    },
+    {
+      "label": "N12",
+      "present": 10,
+      "pr_mean": 0.005982863712914363,
+      "rank_mean": 2,
+      "rank_sum": 2,
+      "full_rank": 3,
+      "max_share": 0.17167465163083281,
+      "layer_entropy": 0.9423523655800399
+    },
+    {
+      "label": "N87",
+      "present": 6,
+      "pr_mean": 0.0053931214978445935,
+      "rank_mean": 3,
+      "rank_sum": 7,
+      "full_rank": 4,
+      "max_share": 0.29879315968001724,
+      "layer_entropy": 0.9268588424299156
+    },
+    {
+      "label": "N3",
+      "present": 11,
+      "pr_mean": 0.005266777288381332,
+      "rank_mean": 4,
+      "rank_sum": 3,
+      "full_rank": 2,
+      "max_share": 0.15581071453924353,
+      "layer_entropy": 0.9453831468005464
+    },
+    {
+      "label": "N41",
+      "present": 3,
+      "pr_mean": 0.004200604834291711,
+      "rank_mean": 5,
+      "rank_sum": 26,
+      "full_rank": 10,
+      "max_share": 0.6283871751232726,
+      "layer_entropy": 0.8187186562384945
+    },
+    {
+      "label": "N37",
+      "present": 4,
+      "pr_mean": 0.003978355520736593,
+      "rank_mean": 6,
+      "rank_sum": 19,
+      "full_rank": 6,
+      "max_share": 0.5304251675006544,
+      "layer_entropy": 0.8657619644020105
+    },
+    {
+      "label": "N76",
+      "present": 10,
+      "pr_mean": 0.00397675586860549,
+      "rank_mean": 7,
+      "rank_sum": 4,
+      "full_rank": 5,
+      "max_share": 0.16752913133998343,
+      "layer_entropy": 0.9711645465254534
+    },
+    {
+      "label": "N85",
+      "present": 11,
+      "pr_mean": 0.0033229778721444074,
+      "rank_mean": 8,
+      "rank_sum": 5,
+      "full_rank": 7,
+      "max_share": 0.10852937590611295,
+      "layer_entropy": 0.996638591404179
+    },
+    {
+      "label": "N82",
+      "present": 6,
+      "pr_mean": 0.003149730177200593,
+      "rank_mean": 9,
+      "rank_sum": 13,
+      "full_rank": 9,
+      "max_share": 0.27142012583675573,
+      "layer_entropy": 0.9370656690603253
+    },
+    {
+      "label": "N79",
+      "present": 3,
+      "pr_mean": 0.0031277842143312812,
+      "rank_mean": 10,
+      "rank_sum": 32,
+      "full_rank": 20,
+      "max_share": 0.5117469217387813,
+      "layer_entropy": 0.9187600274860728
+    }
+  ],
+  "multilayer_top10_sum": [
+    {
+      "label": "N1",
+      "present": 11,
+      "pr_sum": 0.13454521640359346,
+      "rank_mean": 1,
+      "rank_sum": 1,
+      "full_rank": 1
+    },
+    {
+      "label": "N12",
+      "present": 10,
+      "pr_sum": 0.05982863712914362,
+      "rank_mean": 2,
+      "rank_sum": 2,
+      "full_rank": 3
+    },
+    {
+      "label": "N3",
+      "present": 11,
+      "pr_sum": 0.05793455017219467,
+      "rank_mean": 4,
+      "rank_sum": 3,
+      "full_rank": 2
+    },
+    {
+      "label": "N76",
+      "present": 10,
+      "pr_sum": 0.039767558686054895,
+      "rank_mean": 7,
+      "rank_sum": 4,
+      "full_rank": 5
+    },
+    {
+      "label": "N85",
+      "present": 11,
+      "pr_sum": 0.03655275659358848,
+      "rank_mean": 8,
+      "rank_sum": 5,
+      "full_rank": 7
+    },
+    {
+      "label": "N83",
+      "present": 11,
+      "pr_sum": 0.03365725087207763,
+      "rank_mean": 11,
+      "rank_sum": 6,
+      "full_rank": 11
+    },
+    {
+      "label": "N87",
+      "present": 6,
+      "pr_sum": 0.03235872898706756,
+      "rank_mean": 3,
+      "rank_sum": 7,
+      "full_rank": 4
+    },
+    {
+      "label": "N8",
+      "present": 10,
+      "pr_sum": 0.027554145905838122,
+      "rank_mean": 19,
+      "rank_sum": 8,
+      "full_rank": 17
+    },
+    {
+      "label": "N2",
+      "present": 9,
+      "pr_sum": 0.022224423951141305,
+      "rank_mean": 25,
+      "rank_sum": 9,
+      "full_rank": 18
+    },
+    {
+      "label": "N6",
+      "present": 9,
+      "pr_sum": 0.021280877194247847,
+      "rank_mean": 27,
+      "rank_sum": 10,
+      "full_rank": 23
+    }
+  ],
+  "key_actors": [
+    {
+      "node": 1,
+      "label": "N1",
+      "present": 11,
+      "pr_sum": 0.13454521640359346,
+      "pr_mean": 0.012231383309417585,
+      "pr_max": 0.017334009085872765,
+      "max_share": 0.12883407934679875,
+      "layer_entropy": 0.9819830241106712,
+      "full_pagerank": 0.23720302779360877,
+      "full_rank": 1,
+      "rank_mean": 1,
+      "rank_sum": 1
+    },
+    {
+      "node": 12,
+      "label": "N12",
+      "present": 10,
+      "pr_sum": 0.05982863712914362,
+      "pr_mean": 0.005982863712914363,
+      "pr_max": 0.01027106043669324,
+      "max_share": 0.17167465163083281,
+      "layer_entropy": 0.9423523655800399,
+      "full_pagerank": 0.07640891015475014,
+      "full_rank": 3,
+      "rank_mean": 2,
+      "rank_sum": 2
+    },
+    {
+      "node": 87,
+      "label": "N87",
+      "present": 6,
+      "pr_sum": 0.03235872898706756,
+      "pr_mean": 0.0053931214978445935,
+      "pr_max": 0.00966856687727528,
+      "max_share": 0.29879315968001724,
+      "layer_entropy": 0.9268588424299156,
+      "full_pagerank": 0.04114587700145037,
+      "full_rank": 4,
+      "rank_mean": 3,
+      "rank_sum": 7
+    },
+    {
+      "node": 3,
+      "label": "N3",
+      "present": 11,
+      "pr_sum": 0.05793455017219467,
+      "pr_mean": 0.005266777288381332,
+      "pr_max": 0.009026823658839304,
+      "max_share": 0.15581071453924353,
+      "layer_entropy": 0.9453831468005464,
+      "full_pagerank": 0.08124470531268133,
+      "full_rank": 2,
+      "rank_mean": 4,
+      "rank_sum": 3
+    },
+    {
+      "node": 41,
+      "label": "N41",
+      "present": 3,
+      "pr_sum": 0.012601814502875133,
+      "pr_mean": 0.004200604834291711,
+      "pr_max": 0.007918818616889192,
+      "max_share": 0.6283871751232726,
+      "layer_entropy": 0.8187186562384945,
+      "full_pagerank": 0.019386377227528305,
+      "full_rank": 10,
+      "rank_mean": 5,
+      "rank_sum": 26
+    },
+    {
+      "node": 76,
+      "label": "N76",
+      "present": 10,
+      "pr_sum": 0.039767558686054895,
+      "pr_mean": 0.00397675586860549,
+      "pr_max": 0.006662224562186589,
+      "max_share": 0.16752913133998343,
+      "layer_entropy": 0.9711645465254534,
+      "full_pagerank": 0.03394699427793416,
+      "full_rank": 5,
+      "rank_mean": 7,
+      "rank_sum": 4
+    }
+  ],
+  "stability": [
+    {
+      "omega": 0.1,
+      "spearman_vs_omega0.1": 0.9999999999999999,
+      "top10_overlap_vs_omega1": 10
+    },
+    {
+      "omega": 0.5,
+      "spearman_vs_omega0.1": 0.9671882195028755,
+      "top10_overlap_vs_omega1": 10
+    },
+    {
+      "omega": 1.0,
+      "spearman_vs_omega0.1": 0.9326912714197537,
+      "top10_overlap_vs_omega1": 10
+    },
+    {
+      "omega": 2.0,
+      "spearman_vs_omega0.1": 0.8963621934611579,
+      "top10_overlap_vs_omega1": 9
+    }
+  ],
+  "layer_similarity": {
+    "consecutive_edge_jaccard": [
+      0.35294117647058826,
+      0.2727272727272727,
+      0.38666666666666666,
+      0.3181818181818182,
+      0.3870967741935484,
+      0.391304347826087,
+      0.3375,
+      0.3076923076923077,
+      0.25333333333333335,
+      0.26582278481012656
+    ],
+    "consecutive_ari": [
+      0.7771428571428571,
+      0.03536794067313177,
+      -0.02027027027027027,
+      0.2673745173745174,
+      0.5723738626964433,
+      0.20770519262981574,
+      0.4107744107744108,
+      0.4205879402026688,
+      0.3981127836441249,
+      0.6645367412140575
+    ],
+    "phase10_mean_edge_jaccard": 0.15477804935703854
+  },
+  "community_switches": [
+    {
+      "node": 3,
+      "label": "N3",
+      "present": 11,
+      "switches": 6,
+      "switch_rate": 0.6
+    },
+    {
+      "node": 83,
+      "label": "N83",
+      "present": 11,
+      "switches": 6,
+      "switch_rate": 0.6
+    },
+    {
+      "node": 8,
+      "label": "N8",
+      "present": 10,
+      "switches": 5,
+      "switch_rate": 0.5555555555555556
+    },
+    {
+      "node": 11,
+      "label": "N11",
+      "present": 9,
+      "switches": 4,
+      "switch_rate": 0.5
+    },
+    {
+      "node": 85,
+      "label": "N85",
+      "present": 11,
+      "switches": 4,
+      "switch_rate": 0.4
+    },
+    {
+      "node": 5,
+      "label": "N5",
+      "present": 7,
+      "switches": 3,
+      "switch_rate": 0.5
+    },
+    {
+      "node": 9,
+      "label": "N9",
+      "present": 8,
+      "switches": 3,
+      "switch_rate": 0.42857142857142855
+    },
+    {
+      "node": 76,
+      "label": "N76",
+      "present": 10,
+      "switches": 3,
+      "switch_rate": 0.3333333333333333
+    },
+    {
+      "node": 2,
+      "label": "N2",
+      "present": 9,
+      "switches": 2,
+      "switch_rate": 0.25
+    },
+    {
+      "node": 6,
+      "label": "N6",
+      "present": 9,
+      "switches": 2,
+      "switch_rate": 0.25
+    },
+    {
+      "node": 12,
+      "label": "N12",
+      "present": 10,
+      "switches": 2,
+      "switch_rate": 0.2222222222222222
+    },
+    {
+      "node": 14,
+      "label": "N14",
+      "present": 7,
+      "switches": 2,
+      "switch_rate": 0.3333333333333333
+    }
+  ],
+  "key_actor_switches": [
+    {
+      "node": 3,
+      "label": "N3",
+      "present": 11,
+      "switches": 6,
+      "switch_rate": 0.6
+    },
+    {
+      "node": 76,
+      "label": "N76",
+      "present": 10,
+      "switches": 3,
+      "switch_rate": 0.3333333333333333
+    },
+    {
+      "node": 12,
+      "label": "N12",
+      "present": 10,
+      "switches": 2,
+      "switch_rate": 0.2222222222222222
+    },
+    {
+      "node": 87,
+      "label": "N87",
+      "present": 6,
+      "switches": 2,
+      "switch_rate": 0.4
+    },
+    {
+      "node": 1,
+      "label": "N1",
+      "present": 11,
+      "switches": 1,
+      "switch_rate": 0.1
+    },
+    {
+      "node": 41,
+      "label": "N41",
+      "present": 3,
+      "switches": 0,
+      "switch_rate": 0.0
+    }
+  ],
+  "lineage_events": [
+    {
+      "t": 1,
+      "n_comm_t": 3,
+      "n_comm_t1": 3,
+      "matched": 3,
+      "new_lineages": 0
+    },
+    {
+      "t": 2,
+      "n_comm_t": 3,
+      "n_comm_t1": 4,
+      "matched": 2,
+      "new_lineages": 2
+    },
+    {
+      "t": 3,
+      "n_comm_t": 4,
+      "n_comm_t1": 4,
+      "matched": 3,
+      "new_lineages": 1
+    },
+    {
+      "t": 4,
+      "n_comm_t": 4,
+      "n_comm_t1": 5,
+      "matched": 3,
+      "new_lineages": 2
+    },
+    {
+      "t": 5,
+      "n_comm_t": 5,
+      "n_comm_t1": 3,
+      "matched": 2,
+      "new_lineages": 1
+    },
+    {
+      "t": 6,
+      "n_comm_t": 3,
+      "n_comm_t1": 5,
+      "matched": 3,
+      "new_lineages": 2
+    },
+    {
+      "t": 7,
+      "n_comm_t": 5,
+      "n_comm_t1": 5,
+      "matched": 5,
+      "new_lineages": 0
+    },
+    {
+      "t": 8,
+      "n_comm_t": 5,
+      "n_comm_t1": 4,
+      "matched": 4,
+      "new_lineages": 0
+    },
+    {
+      "t": 9,
+      "n_comm_t": 4,
+      "n_comm_t1": 5,
+      "matched": 3,
+      "new_lineages": 2
+    },
+    {
+      "t": 10,
+      "n_comm_t": 5,
+      "n_comm_t1": 5,
+      "matched": 4,
+      "new_lineages": 1
+    }
+  ],
+  "supra_louvain_sensitivity": [
+    {
+      "omega": 0.05,
+      "n_communities": 16,
+      "avg_layer_span": 1.0625,
+      "max_layer_span": 2,
+      "mean_flexibility": 0.6056593977154725,
+      "N1_flex": 1.0,
+      "N3_flex": 1.0,
+      "N41_flex": 1.0
+    },
+    {
+      "omega": 0.1,
+      "n_communities": 15,
+      "avg_layer_span": 1.1333333333333333,
+      "max_layer_span": 2,
+      "mean_flexibility": 0.6031671858774663,
+      "N1_flex": 1.0,
+      "N3_flex": 1.0,
+      "N41_flex": 1.0
+    },
+    {
+      "omega": 0.5,
+      "n_communities": 11,
+      "avg_layer_span": 1.6363636363636365,
+      "max_layer_span": 3,
+      "mean_flexibility": 0.4733459427384661,
+      "N1_flex": 0.7,
+      "N3_flex": 0.8,
+      "N41_flex": 1.0
+    },
+    {
+      "omega": 1.0,
+      "n_communities": 8,
+      "avg_layer_span": 4.75,
+      "max_layer_span": 8,
+      "mean_flexibility": 0.2378319240468773,
+      "N1_flex": 0.4,
+      "N3_flex": 0.4,
+      "N41_flex": 0.0
+    },
+    {
+      "omega": 2.0,
+      "n_communities": 15,
+      "avg_layer_span": 5.2,
+      "max_layer_span": 8,
+      "mean_flexibility": 0.09623572170301141,
+      "N1_flex": 0.3,
+      "N3_flex": 0.2,
+      "N41_flex": 0.0
+    },
+    {
+      "omega": 5.0,
+      "n_communities": 21,
+      "avg_layer_span": 6.714285714285714,
+      "max_layer_span": 11,
+      "mean_flexibility": 0.07326435246995995,
+      "N1_flex": 0.2,
+      "N3_flex": 0.1,
+      "N41_flex": 0.0
+    }
+  ],
+  "seizure": {
+    "documented_amounts_musd": {
+      "4": 2.5,
+      "6": 1.3,
+      "7": 3.5,
+      "8": 0.36,
+      "9": 4.3,
+      "10": 18.7,
+      "11": 1.3
+    },
+    "inferred_windows": {
+      "1": "1994-07/08",
+      "2": "1994-09/10",
+      "3": "1994-11/12",
+      "4": "1995-01/02",
+      "5": "1995-03/04",
+      "6": "1995-05/06",
+      "7": "1995-07/08",
+      "8": "1995-09/10",
+      "9": "1995-11/12",
+      "10": "1996-01/02",
+      "11": "1996-03/04"
+    },
+    "case_conclusion": "1996 年 4 月结案，32 人在加拿大和西班牙被捕（Public Safety Canada 1997）",
+    "event_study": [
+      {
+        "metric": "d_deg",
+        "mean_abs_seizure": 0.08889265662083996,
+        "mean_abs_non_seizure": 0.003566012840206375,
+        "mannwhitney_p": 0.06666666666666667
+      },
+      {
+        "metric": "d_n1",
+        "mean_abs_seizure": 0.20969688332430264,
+        "mean_abs_non_seizure": 0.038729721580327094,
+        "mannwhitney_p": 0.016666666666666666
+      },
+      {
+        "metric": "d_qwz",
+        "mean_abs_seizure": 4.25505307241779,
+        "mean_abs_non_seizure": 6.547332060884483,
+        "mannwhitney_p": 0.26666666666666666
+      },
+      {
+        "metric": "d_comp",
+        "mean_abs_seizure": 0.7142857142857143,
+        "mean_abs_non_seizure": 0.0,
+        "mannwhitney_p": 0.15142636108570376
+      },
+      {
+        "metric": "edge_jaccard",
+        "mean_abs_seizure": 0.33277374493172424,
+        "mean_abs_non_seizure": 0.3146167557932264,
+        "mannwhitney_p": 0.8333333333333333
+      }
+    ]
+  }
+}

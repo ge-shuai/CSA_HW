@@ -1,0 +1,182 @@
+{
+  "n_nodes": 110,
+  "n_edges": 205,
+  "key_actors": {
+    "1": "哈希什协调人",
+    "3": "联络人/副手",
+    "12": "可卡因协调人",
+    "76": "关键毒贩",
+    "87": "资金投资人"
+  },
+  "top5_sets": {
+    "degree": [
+      1,
+      3,
+      12,
+      76,
+      87
+    ],
+    "strength": [
+      1,
+      3,
+      12,
+      76,
+      87
+    ],
+    "degree_cent": [
+      1,
+      3,
+      12,
+      76,
+      87
+    ],
+    "betweenness": [
+      1,
+      3,
+      12,
+      76,
+      87
+    ],
+    "betweenness_w": [
+      1,
+      3,
+      12,
+      37,
+      87
+    ],
+    "closeness": [
+      1,
+      3,
+      12,
+      41,
+      76
+    ],
+    "closeness_w": [
+      1,
+      3,
+      76,
+      85,
+      87
+    ],
+    "eigenvector": [
+      1,
+      3,
+      76,
+      85,
+      87
+    ],
+    "pagerank": [
+      1,
+      3,
+      12,
+      76,
+      87
+    ],
+    "kcore": [
+      1,
+      3,
+      8,
+      9,
+      12
+    ],
+    "h_index": [
+      1,
+      3,
+      12,
+      76,
+      87
+    ]
+  },
+  "top5_exact_match": {
+    "degree": true,
+    "strength": true,
+    "degree_cent": true,
+    "betweenness": true,
+    "betweenness_w": false,
+    "closeness": false,
+    "closeness_w": false,
+    "eigenvector": false,
+    "pagerank": true,
+    "kcore": false,
+    "h_index": true
+  },
+  "key_actor_ranks": {
+    "1": {
+      "degree_rank": 1,
+      "strength_rank": 1,
+      "degree_cent_rank": 1,
+      "betweenness_rank": 1,
+      "betweenness_w_rank": 1,
+      "closeness_rank": 1,
+      "closeness_w_rank": 1,
+      "eigenvector_rank": 1,
+      "pagerank_rank": 1,
+      "kcore_rank": 1,
+      "h_index_rank": 1
+    },
+    "3": {
+      "degree_rank": 3,
+      "strength_rank": 2,
+      "degree_cent_rank": 3,
+      "betweenness_rank": 5,
+      "betweenness_w_rank": 2,
+      "closeness_rank": 2,
+      "closeness_w_rank": 2,
+      "eigenvector_rank": 2,
+      "pagerank_rank": 2,
+      "kcore_rank": 1,
+      "h_index_rank": 2
+    },
+    "12": {
+      "degree_rank": 2,
+      "strength_rank": 3,
+      "degree_cent_rank": 2,
+      "betweenness_rank": 2,
+      "betweenness_w_rank": 3,
+      "closeness_rank": 3,
+      "closeness_w_rank": 12,
+      "eigenvector_rank": 14,
+      "pagerank_rank": 3,
+      "kcore_rank": 1,
+      "h_index_rank": 2
+    },
+    "76": {
+      "degree_rank": 5,
+      "strength_rank": 5,
+      "degree_cent_rank": 5,
+      "betweenness_rank": 4,
+      "betweenness_w_rank": 6,
+      "closeness_rank": 4,
+      "closeness_w_rank": 5,
+      "eigenvector_rank": 4,
+      "pagerank_rank": 5,
+      "kcore_rank": 1,
+      "h_index_rank": 5
+    },
+    "87": {
+      "degree_rank": 4,
+      "strength_rank": 4,
+      "degree_cent_rank": 4,
+      "betweenness_rank": 3,
+      "betweenness_w_rank": 4,
+      "closeness_rank": 6,
+      "closeness_w_rank": 3,
+      "eigenvector_rank": 5,
+      "pagerank_rank": 4,
+      "kcore_rank": 1,
+      "h_index_rank": 2
+    }
+  },
+  "mean_spearman": 0.7061578765512327,
+  "min_spearman": 0.39983801284091564,
+  "max_spearman": 1.0,
+  "top5_jaccard_mean": 0.692207792207792,
+  "n1": {
+    "degree": 60,
+    "strength": 2047.0,
+    "betweenness": 0.6374593834073957,
+    "pagerank": 0.23720302779360877
+  },
+  "degree_sum": 410,
+  "n1_degree_share": 0.14634146341463414
+}

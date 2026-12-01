@@ -1,0 +1,10 @@
+# prop_name, value
+name,caviar (phase1)
+description,"Directed networks of communication among participants in a drug importation network (hashish and cocaine) operating out of Montreal, Canada, targeted by Project Caviar, a joint investigation by the Montreal Police, the Royal Canadian Mounted Police and law-enforcement agencies of several other countries between 1994 and 1996. Instead of arresting participants, the investigation used a \"seize and wait\" strategy: 11 drug consignments were seized over two years, and arrests took place only at the end, making it possible to study the evolution of the network under disruption (Morselli and Petit, 2007).
+
+The data come from evidence submitted during the trials of 22 participants, comprising 4279 paragraphs of transcripts of intercepted telephone conversations. Of the 318 individuals named in them, the 110 who took part in the trafficking operations are included. Nodes are participants (numbered in `name`, as in the source), and a directed edge indicates communication from one participant to another, with the edge property `weight` giving the level of communication activity. The networks `phase1` to `phase11` correspond to the 11 two-month phases of the investigation, and `full` aggregates all of them. Data reconstructed from the appendix of Morselli's book \"Inside Criminal Networks\" (2009) by the UCINET datasets collection (University of Manchester).[^ucinet]
+
+[^ucinet]: Description obtained in part from the [UCINET datasets page](https://sites.google.com/site/ucinetsoftware/datasets/covert-networks/caviar)."
+citation,"['C. Morselli and K. Petit, \"Law-enforcement disruption of a drug importation network.\" Global Crime 8(2), 109-130 (2007), https://doi.org/10.1080/17440570701362208', 'C. Morselli, \"Inside Criminal Networks.\" Springer, New York (2009), https://doi.org/10.1007/978-0-387-09526-4']"
+url,https://sites.google.com/site/ucinetsoftware/datasets/covert-networks/caviar
+tags,"['Social', 'Communication', 'Weighted', 'Temporal']"

@@ -1,0 +1,51 @@
+{
+  "unweighted_louvain": {
+    "k": 7,
+    "Q": 0.47966686496133254,
+    "sizes": [
+      25,
+      25,
+      21,
+      18,
+      10,
+      7,
+      4
+    ],
+    "key_actor_community": {
+      "N1": 0,
+      "N3": 3,
+      "N12": 1,
+      "N76": 4,
+      "N87": 2
+    },
+    "null_Q_mean": 0.40924830458060674,
+    "null_Q_sd": 0.008291284939137868,
+    "z": 8.493081699354548,
+    "p_ge_obs": 0.0
+  },
+  "weighted_louvain": {
+    "k": 7,
+    "Q": 0.39107238234481057,
+    "key_actor_community": {
+      "N1": 0,
+      "N3": 0,
+      "N12": 1,
+      "N76": 0,
+      "N87": 2
+    }
+  },
+  "cross_community": {
+    "unweighted_partition": {
+      "cross_edge_count_share": 0.34146341463414637,
+      "cross_weight_share": 0.5888324873096447,
+      "perm_weight_share_mean": 0.33871587704455725,
+      "perm_weight_share_sd": 0.0844902923822806,
+      "z": 2.9602999730835604,
+      "p_ge_obs": 0.0
+    },
+    "weighted_partition": {
+      "cross_edge_count_share": 0.25365853658536586,
+      "cross_weight_share": 0.1787930062041737
+    }
+  }
+}

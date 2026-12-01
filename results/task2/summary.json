@@ -1,0 +1,280 @@
+{
+  "stability": {
+    "n_seeds": 100,
+    "best_seed": 0,
+    "community_count_distribution": {
+      "7": 90,
+      "6": 10
+    },
+    "Q_mean": 0.3893430699223706,
+    "Q_sd": 0.005600485301817312,
+    "Q_min": 0.36904936299299285,
+    "Q_max": 0.39107238234481057,
+    "pairwise_ARI_mean": 0.9566769484440032,
+    "pairwise_ARI_min": 0.6567914906330591,
+    "pairwise_ARI_max": 1.0
+  },
+  "null_modularity": {
+    "observed_weighted_Q": 0.39107238234481057,
+    "observed_unweighted_Q": 0.42673408685306363,
+    "null_rewire_shuffle_weights": {
+      "mean": 0.4295948501847138,
+      "sd": 0.04962215048885603,
+      "z": -0.7763159689855531,
+      "p_ge_obs": 0.915
+    },
+    "null_rewire_keep_weights": {
+      "mean": 0.3880944916943686,
+      "sd": 0.05579026605562177,
+      "z": 0.05337652714315906,
+      "p_ge_obs": 0.765
+    },
+    "null_configuration_unweighted": {
+      "mean": 0.5021340754488962,
+      "sd": 0.015204797083393787,
+      "z": -4.958960529514868,
+      "p_ge_obs": 1.0
+    }
+  },
+  "louvain_vs_gn": {
+    "ARI": 0.7455181137418785,
+    "NMI": 0.8027102945533529,
+    "louvain_Q": 0.39107238234481057,
+    "gn_Q": 0.32660824824584084,
+    "louvain_k": 7,
+    "gn_k": 8
+  },
+  "communities": [
+    {
+      "community": 0,
+      "size": 48,
+      "internal_edges": 80,
+      "density": 0.07092198581560284,
+      "key_actors": [
+        "N1",
+        "N3",
+        "N76"
+      ],
+      "top_degree": [
+        "N1",
+        "N3",
+        "N76",
+        "N8",
+        "N9"
+      ]
+    },
+    {
+      "community": 1,
+      "size": 23,
+      "internal_edges": 28,
+      "density": 0.11067193675889328,
+      "key_actors": [
+        "N12"
+      ],
+      "top_degree": [
+        "N12",
+        "N14",
+        "N79",
+        "N24",
+        "N102"
+      ]
+    },
+    {
+      "community": 2,
+      "size": 22,
+      "internal_edges": 28,
+      "density": 0.12121212121212122,
+      "key_actors": [
+        "N87"
+      ],
+      "top_degree": [
+        "N87",
+        "N37",
+        "N41",
+        "N13",
+        "N81"
+      ]
+    },
+    {
+      "community": 3,
+      "size": 7,
+      "internal_edges": 9,
+      "density": 0.42857142857142855,
+      "key_actors": [],
+      "top_degree": [
+        "N83",
+        "N86",
+        "N49",
+        "N84",
+        "N52"
+      ]
+    },
+    {
+      "community": 4,
+      "size": 4,
+      "internal_edges": 4,
+      "density": 0.6666666666666666,
+      "key_actors": [],
+      "top_degree": [
+        "N82",
+        "N96",
+        "N46",
+        "N36"
+      ]
+    },
+    {
+      "community": 5,
+      "size": 4,
+      "internal_edges": 3,
+      "density": 0.5,
+      "key_actors": [],
+      "top_degree": [
+        "N89",
+        "N7",
+        "N109",
+        "N110"
+      ]
+    },
+    {
+      "community": 6,
+      "size": 2,
+      "internal_edges": 1,
+      "density": 1.0,
+      "key_actors": [],
+      "top_degree": [
+        "N103",
+        "N104"
+      ]
+    }
+  ],
+  "key_actor_community": {
+    "N1": 0,
+    "N3": 0,
+    "N12": 1,
+    "N76": 0,
+    "N87": 2
+  },
+  "top_participation": [
+    {
+      "label": "N31",
+      "community": 0,
+      "degree": 4,
+      "participation": 0.75,
+      "within_z": -0.027199767896304256
+    },
+    {
+      "label": "N82",
+      "community": 4,
+      "degree": 7,
+      "participation": 0.653061224489796,
+      "within_z": 1.6464638998453551
+    },
+    {
+      "label": "N89",
+      "community": 5,
+      "degree": 9,
+      "participation": 0.6419753086419753,
+      "within_z": 1.6774842736586515
+    },
+    {
+      "label": "N14",
+      "community": 1,
+      "degree": 7,
+      "participation": 0.6122448979591837,
+      "within_z": 0.6866804405332328
+    },
+    {
+      "label": "N76",
+      "community": 0,
+      "degree": 15,
+      "participation": 0.5866666666666667,
+      "within_z": 1.169590019541083
+    },
+    {
+      "label": "N9",
+      "community": 0,
+      "degree": 7,
+      "participation": 0.5714285714285714,
+      "within_z": 0.2991974468593468
+    },
+    {
+      "label": "N13",
+      "community": 2,
+      "degree": 5,
+      "participation": 0.5599999999999999,
+      "within_z": 0.4119737464108565
+    },
+    {
+      "label": "N12",
+      "community": 1,
+      "degree": 28,
+      "participation": 0.5331632653061223,
+      "within_z": 4.498940817286698
+    },
+    {
+      "label": "N3",
+      "community": 0,
+      "degree": 27,
+      "participation": 0.5294924554183813,
+      "within_z": 2.4751788785636872
+    },
+    {
+      "label": "N1",
+      "community": 0,
+      "degree": 60,
+      "participation": 0.5111111111111111,
+      "within_z": 6.065548240875849
+    }
+  ],
+  "weight_vs_topology": {
+    "unweighted_louvain": {
+      "k": 7,
+      "Q": 0.47966686496133254,
+      "sizes": [
+        25,
+        25,
+        21,
+        18,
+        10,
+        7,
+        4
+      ],
+      "key_actor_community": {
+        "N1": 0,
+        "N3": 3,
+        "N12": 1,
+        "N76": 4,
+        "N87": 2
+      },
+      "null_Q_mean": 0.40924830458060674,
+      "null_Q_sd": 0.008291284939137868,
+      "z": 8.493081699354548,
+      "p_ge_obs": 0.0
+    },
+    "weighted_louvain": {
+      "k": 7,
+      "Q": 0.39107238234481057,
+      "key_actor_community": {
+        "N1": 0,
+        "N3": 0,
+        "N12": 1,
+        "N76": 0,
+        "N87": 2
+      }
+    },
+    "cross_community": {
+      "unweighted_partition": {
+        "cross_edge_count_share": 0.34146341463414637,
+        "cross_weight_share": 0.5888324873096447,
+        "perm_weight_share_mean": 0.33871587704455725,
+        "perm_weight_share_sd": 0.0844902923822806,
+        "z": 2.9602999730835604,
+        "p_ge_obs": 0.0
+      },
+      "weighted_partition": {
+        "cross_edge_count_share": 0.25365853658536586,
+        "cross_weight_share": 0.1787930062041737
+      }
+    }
+  }
+}

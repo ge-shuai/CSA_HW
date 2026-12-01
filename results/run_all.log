@@ -1,0 +1,173 @@
+
+======================================================================
+[1/6] task1_centrality.py
+======================================================================
+Task 1 done.
+ consensus_rank label  mean_rank  degree  betweenness  pagerank  is_key_actor
+              1    N1   1.000000      60     0.637459  0.237203          True
+              2    N3   2.363636      27     0.105205  0.081245          True
+              3   N87   3.636364      16     0.119279  0.041146          True
+              4   N12   4.272727      28     0.292142  0.076409          True
+              5   N76   4.454545      15     0.115199  0.033947          True
+              6   N82   9.090909       7     0.032586  0.023354         False
+              7   N37   9.272727      11     0.074513  0.033337         False
+              8   N83   9.636364       8     0.023600  0.019297         False
+              9   N14  10.363636       7     0.021478  0.025491         False
+             10   N85  10.454545       5     0.000739  0.027208         False
+             11   N89  11.454545       9     0.040314  0.010885         False
+             12    N8  12.181818       8     0.006901  0.011006         False
+             13   N41  12.363636      11     0.069591  0.019386         False
+             14    N9  13.454545       7     0.006259  0.008679         False
+             15   N86  14.727273       6     0.015657  0.011760         False
+
+Top-5 exact match: {'degree': True, 'strength': True, 'degree_cent': True, 'betweenness': True, 'betweenness_w': False, 'closeness': False, 'closeness_w': False, 'eigenvector': False, 'pagerank': True, 'kcore': False, 'h_index': True}
+Mean Spearman: 0.706 min: 0.4
+N1 degree share: 0.146
+[1/6] done in 2.7s
+
+======================================================================
+[2/6] task2_communities.py
+======================================================================
+Task 2 done.
+Louvain: k=7, Q=0.391; seed stability k distribution={7: 90, 6: 10}, ARI=0.957
+GN: k=8, Q=0.327; ARI(Louvain,GN)=0.746
+Null Q: mean=0.430, z=-0.78, p=0.915
+Key actor communities: {'N1': 0, 'N3': 0, 'N12': 1, 'N76': 0, 'N87': 2}
+Top participation: label  participation  degree
+  N31       0.750000       4
+  N82       0.653061       7
+  N89       0.641975       9
+  N14       0.612245       7
+  N76       0.586667      15
+   N9       0.571429       7
+  N13       0.560000       5
+  N12       0.533163      28
+[2/6] done in 16.1s
+
+======================================================================
+[3/6] task3_robustness.py
+======================================================================
+D:\mine\homework\complex_system\report\new_crime_net\code\task3_robustness.py:49: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  return float(np.trapz(curve, x))
+Task 3 done.
+            strategy  lcc_at_1  lcc_at_3  lcc_at_5  lcc_at_10pct  k_to_lcc50  k_to_lcc20  k_to_lcc10  auc_lcc  eff_at_1  eff_at_5
+     degree_adaptive  0.790909  0.618182  0.390909      0.054545           5           8          10 0.043244  0.237116  0.052681
+betweenness_adaptive  0.790909  0.618182  0.390909      0.045455           4           7           9 0.046247  0.237116  0.052681
+              degree  0.790909  0.618182  0.390909      0.054545           5           9           9 0.048415  0.237116  0.052681
+             h_index  0.790909  0.618182  0.390909      0.109091           5           8          12 0.048415  0.237116  0.052681
+               kcore  0.790909  0.618182  0.390909      0.054545           5           9           9 0.049166  0.237116  0.052681
+         betweenness  0.790909  0.572727  0.390909      0.181818           5           9          17 0.057423  0.237116  0.052681
+            pagerank  0.790909  0.618182  0.390909      0.172727           5          10          17 0.058007  0.237116  0.052681
+            strength  0.790909  0.618182  0.390909      0.236364           5          15          16 0.066347  0.237116  0.052681
+       betweenness_w  0.790909  0.618182  0.463636      0.181818           5          11          15 0.068015  0.237116  0.071607
+           closeness  0.790909  0.618182  0.445455      0.145455           4           8          15 0.068599  0.237116  0.070402
+         eigenvector  0.790909  0.745455  0.481818      0.409091           5          15          22 0.096956  0.237116  0.099413
+              random  0.987045  0.958045  0.929591      0.847727          39          69          83 0.378465       NaN       NaN
+          kpp_greedy  0.790909  0.572727  0.390909      0.109091           5           7          12      NaN       NaN       NaN
+
+KPP order: [('N1', 0.791), ('N12', 0.655), ('N87', 0.573), ('N3', 0.536), ('N76', 0.391), ('N8', 0.245), ('N41', 0.109), ('N2', 0.109), ('N83', 0.109), ('N85', 0.109), ('N82', 0.109), ('N89', 0.073), ('N37', 0.055), ('N86', 0.045), ('N78', 0.036)]
+Edge removal: {'heavy_first_lcc_at_5pct': 1.0, 'weak_first_lcc_at_5pct': 0.9454545454545454, 'edge_btw_lcc_at_5pct': 0.9818181818181818, 'random_lcc_at_5pct': 0.9760000000000004, 'efficiency_at_5pct': [{'strategy': 'heavy_first', 'efficiency': 0.39661940505977117, 'cross_efficiency': 0.37216291024118636}, {'strategy': 'weak_first', 'efficiency': 0.3624520433694919, 'cross_efficiency': 0.381292889472898}, {'strategy': 'edge_betweenness', 'efficiency': 0.3678926883514082, 'cross_efficiency': 0.35164146574035643}, {'strategy': 'random', 'efficiency': 0.38777101288110855, 'cross_efficiency': 0.38361236583373537}]}
+[3/6] done in 9.1s
+
+======================================================================
+[4/6] task4_topology.py
+======================================================================
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Task 4 done.
+                                0
+n                      110.000000
+m                      205.000000
+density                  0.034195
+avg_degree               3.727273
+max_degree              60.000000
+degree_cv                1.849932
+top10_degree_share       0.487805
+degree_centralization    0.525824
+clustering               0.335444
+transitivity             0.122873
+assortativity           -0.361571
+efficiency_lcc           0.411957
+avg_path_lcc             2.655213
+diameter_lcc             5.000000
+lcc_share                1.000000
+louvain_Q                0.473302
+louvain_k                8.000000
+
+CAVIAR vs null z:
+        metric  observed  null_mean      z  p_ge_obs
+    clustering     0.335      0.229  5.045     0.000
+  transitivity     0.123      0.106  1.999     0.025
+ assortativity    -0.362     -0.360 -0.210     0.670
+efficiency_lcc     0.412      0.416 -0.742     0.765
+  avg_path_lcc     2.655      2.646  0.219     0.400
+     louvain_Q     0.473      0.409  7.801     0.000
+
+Small social networks:
+    name  n   m  density  clustering  assortativity  avg_path_lcc
+dolphins 62 159    0.084       0.259         -0.044         3.357
+  lesmis 77 254    0.087       0.573         -0.165         2.641
+  karate 34  78    0.139       0.571         -0.476         2.408
+[4/6] done in 25.8s
+
+======================================================================
+[5/6] task5_link_prediction.py
+======================================================================
+D:\Installation_package\miniconda\envs\complex_system\lib\site-packages\scipy\stats\_wilcoxon.py:199: UserWarning: Sample size too small for normal approximation.
+  temp = _wilcoxon_iv(x, y, zero_method, correction, alternative, method, axis)
+Task 5 done.
+Static CV mean AUC: {'cn_auc': 0.739, 'jaccard_auc': 0.627, 'aa_auc': 0.766, 'ra_auc': 0.767, 'pa_auc': 0.692, 'wcn_auc': 0.745, 'random_auc': 0.522}
+Temporal mean AUC: {'cn_auc': 0.676, 'jaccard_auc': 0.545, 'aa_auc': 0.717, 'ra_auc': 0.716, 'pa_auc': 0.736, 'wcn_auc': 0.714, 'random_auc': 0.517}
+Temporal mean AP: {'cn_ap': 0.115, 'jaccard_ap': 0.055, 'aa_ap': 0.187, 'ra_ap': 0.189, 'pa_ap': 0.202, 'wcn_ap': 0.168, 'random_ap': 0.074}
+N1 share of new edges: 0.213 any key actor: 0.678
+Tie survival AUC: {'weight_auc': 0.643, 'cn_auc': 0.387, 'aa_auc': 0.421, 'pa_auc': 0.514, 'degree_max_auc': 0.649, 'degree_min_auc': 0.34}
+PA vs others: {'pa_vs_aa': {'stat': 22.0, 'p': 1.0, 'mean_diff': 0.018712342367962178}, 'pa_vs_cn': {'stat': 9.0, 'p': 0.20757844233562428, 'mean_diff': 0.05964480166783687}, 'pa_vs_jaccard': {'stat': 2.0, 'p': 0.01171875, 'mean_diff': 0.19082091436124077}, 'pa_vs_ra': {'stat': 22.0, 'p': 1.0, 'mean_diff': 0.019682349750316463}}
+[5/6] done in 3.0s
+
+======================================================================
+[6/6] task6_temporal.py
+======================================================================
+Task 6 done.
+ phase  n  m  components  lcc_frac  density  avg_degree  clustering  assortativity  efficiency  deg_centralization  btw_centralization  n1_btw  n1_share  btw_hhi  btw_top3_share  Qw_obs  Qw_null_mean  Qw_null_sd   Qw_z  Qw_p  kw_mode  Qu_obs  Qu_null_mean  Qu_null_sd  Qu_z  Qu_p  ku_mode  agg_top5_overlap  agg_top5_present  P_1_12_same  P_1_3_same  P_12_3_same  P_1_87_same  P_12_87_same  P_3_41_same
+     1 15 18           1     1.000    0.171       2.400       0.169         -0.648       0.553               0.791               0.068   0.907     0.764    0.602           0.929   0.247         0.280       0.030 -1.122  0.97        3   0.285         0.277       0.016 0.503  0.24        3                 1                 2          NaN        1.00          NaN          NaN           NaN          NaN
+     2 24 28           1     1.000    0.101       2.333       0.140         -0.570       0.505               0.791               0.042   0.943     0.732    0.554           0.895   0.085         0.339       0.028 -9.079  1.00        3   0.339         0.335       0.012 0.313  0.37        4                 2                 4         1.00        1.00          1.0          NaN           NaN          NaN
+     3 33 56           1     1.000    0.106       3.394       0.476         -0.432       0.515               0.785               0.026   0.830     0.689    0.491           0.825   0.068         0.353       0.067 -4.242  1.00        4   0.341         0.311       0.016 1.921  0.04        5                 2                 4         0.64        0.64          1.0          NaN           NaN          NaN
+     4 33 48           1     1.000    0.091       2.909       0.321         -0.445       0.473               0.668               0.026   0.839     0.566    0.351           0.759   0.270         0.375       0.035 -2.957  0.99        4   0.404         0.369       0.015 2.276  0.02        5                 2                 4         1.00        1.00          1.0          NaN           NaN          NaN
+     5 32 39           1     1.000    0.079       2.438       0.245         -0.513       0.469               0.673               0.029   0.884     0.607    0.412           0.837   0.209         0.398       0.019 -9.805  1.00        5   0.414         0.394       0.013 1.583  0.06        4                 2                 4         0.00        0.00          1.0          NaN           NaN          NaN
+     6 27 47           1     1.000    0.134       3.481       0.530         -0.593       0.517               0.603               0.021   0.543     0.430    0.315           0.913   0.254         0.312       0.074 -0.786  0.94        3   0.285         0.271       0.012 1.089  0.14        4                 4                 5         0.00        0.00          1.0         1.00           0.0          NaN
+     7 36 49           2     0.833    0.078       2.722       0.370         -0.476       0.368               0.644               0.017   0.589     0.686    0.505           0.928   0.189         0.394       0.034 -6.108  1.00        5   0.455         0.395       0.012 5.069  0.00        5                 4                 5         0.00        1.00          0.0         1.00           0.0          NaN
+     8 42 58           1     1.000    0.067       2.762       0.225         -0.532       0.409               0.441               0.013   0.554     0.280    0.168           0.619   0.386         0.436       0.028 -1.763  0.97        5   0.451         0.434       0.013 1.264  0.11        5                 4                 5         0.00        1.00          0.0         0.18           0.0          NaN
+     9 34 44           1     1.000    0.078       2.588       0.111         -0.378       0.409               0.271               0.017   0.249     0.127    0.163           0.603   0.481         0.463       0.019  0.968  0.15        4   0.490         0.458       0.016 1.971  0.01        6                 5                 5         0.00        0.00          0.0         0.00           0.0          1.0
+    10 42 50           3     0.738    0.058       2.381       0.240         -0.379       0.260               0.272               0.008   0.343     0.347    0.202           0.714   0.563         0.528       0.023  1.513  0.05        5   0.597         0.529       0.018 3.680  0.00        6                 3                 5         0.00        1.00          0.0         1.00           0.0          0.0
+    11 41 50           2     0.951    0.061       2.439       0.235         -0.412       0.319               0.251               0.013   0.526     0.215    0.158           0.617   0.665         0.530       0.017  8.053  0.00        5   0.618         0.528       0.018 4.950  0.00        7                 3                 5         0.00        0.00          1.0         1.00           0.0          0.0
+
+Trends:
+  deg_centralization: rho=-0.973, p_perm=0.0001
+  n1_share: rho=-0.891, p_perm=0.0003
+  btw_hhi: rho=-0.873, p_perm=0.0008
+  btw_top3_share: rho=-0.700, p_perm=0.0223
+  Qw_obs: rho=0.791, p_perm=0.0052
+  Qu_obs: rho=0.855, p_perm=0.0018
+  Qw_z: rho=0.645, p_perm=0.0349
+  Qu_z: rho=0.664, p_perm=0.0324
+  components: rho=0.650, p_perm=0.0395
+  P_1_12_same: rho=-0.787, p_perm=0.0112
+  P_1_3_same: rho=-0.321, p_perm=0.3286
+  P_12_3_same: rho=-0.569, p_perm=0.1191
+
+N3 collapse: {'phase8_degree': 13, 'phase9_degree': 11, 'phase9_betweenness': 0.5762310606060607, 'phase10_degree': 1, 'phase11_degree': 1, 'phase11_neighbors': [12]}
+N41 rise: {'first_present_phase': 9, 'phase9_degree': 1, 'phase10_degree': 2, 'phase11_degree': 9, 'phase11_betweenness': 0.554059829059829}
+Phase10 components: [31, 9, 2]
+[6/6] done in 97.8s
+
+All tasks finished in 154.5s
