@@ -113,6 +113,7 @@ xelatex main.tex
 | --- | --- | --- |
 | 最终实验报告 | `report/CAVIAR_实验报告.pdf` | 43 页，含六个问题 + 补充探索 + 数学定义 + 图表 |
 | 报告 LaTeX 工程 | `report/main.tex` 等 | 可用 XeLaTeX 复现 |
+| 报告工程包 | `CAVIAR_实验报告_工程包.zip` | 自包含 LaTeX 源、PDF 与全部 22 张引用图，解压后可独立编译 |
 | 最终答辩 PPT | `materials/答辩PPT_最终版.pptx` | 29 页，Q1–Q6 + 小组分工 |
 | 补充探索汇总 | `explore_nonkey/汇总_非关键节点瓦解探究.md` | 方法、指标、结果、图 |
 | 补充探索结论版 | `explore_nonkey/非关键节点瓦解_结论版.pdf` | 9 页结论先行版 |
