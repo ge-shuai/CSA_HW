@@ -1,0 +1,55 @@
+CAVIAR full: n=110, m=205
+consensus top5: [1, 3, 87, 12, 76]
+communities: [28, 20, 19, 14, 11, 9, 5, 4] | articulation points: [1, 3, 12, 37, 41, 76, 81, 82, 87, 89, 103, 107]
+top conditional non-key targets: [{'label': 'N8', 'conditional_lcc_drop': 0.09999999999999998, 'consensus_rank': 12}, {'label': 'N78', 'conditional_lcc_drop': 0.04545454545454547, 'consensus_rank': 27}, {'label': 'N82', 'conditional_lcc_drop': 0.036363636363636376, 'consensus_rank': 6}, {'label': 'N89', 'conditional_lcc_drop': 0.036363636363636376, 'consensus_rank': 11}, {'label': 'N14', 'conditional_lcc_drop': 0.036363636363636376, 'consensus_rank': 9}, {'label': 'N79', 'conditional_lcc_drop': 0.036363636363636376, 'consensus_rank': 25}, {'label': 'N37', 'conditional_lcc_drop': 0.036363636363636376, 'consensus_rank': 7}, {'label': 'N88', 'conditional_lcc_drop': 0.027272727272727282, 'consensus_rank': 23}, {'label': 'N41', 'conditional_lcc_drop': 0.027272727272727282, 'consensus_rank': 13}, {'label': 'N2', 'conditional_lcc_drop': 0.018181818181818188, 'consensus_rank': 18}]
+greedy all: [1, 12, 87, 3, 76, 8, 41, 2, 83, 85, 82, 89, 37, 86, 78]
+greedy nonkey: [37, 41, 89, 82, 81, 96, 103, 107, 2, 83, 85, 88, 4, 5, 90]
+greedy nonkey strict: [89, 41, 81, 103, 107, 2, 88, 4, 5, 90, 86, 6, 7, 8, 9]
+            strategy  lcc_at_5  lcc_at_7  k50  k20  k10
+          greedy_all  0.390909  0.109091    5  7.0 12.0
+       greedy_nonkey  0.854545  0.818182   38 71.0 82.0
+greedy_nonkey_strict  0.890909  0.872727   46 79.0 90.0
+       degree_nonkey  0.872727  0.854545   41 82.0 93.0
+          ci1_nonkey  0.872727  0.854545   41 82.0 93.0
+          ci2_nonkey  0.872727  0.854545   39 82.0 93.0
+       corehd_nonkey  0.872727  0.854545   37  NaN  NaN
+        artic_nonkey  0.854545  0.818182   40 82.0 93.0
+       broker_nonkey  0.954545  0.927273   41 82.0 93.0
+       random_nonkey  0.950318  0.930545   52  NaN  NaN
+          random_all  0.933136  0.907500   39  NaN  NaN
+
+best mixed by m (k50):
+ m             fixed  k50  k20  k10  T1_at_k50  T2_at_k50
+ 0                 -   38  NaN  NaN          0         10
+ 1                N1   12 41.0 52.0          1          7
+ 2            N1+N12    6 25.0 34.0          2          4
+ 3        N1+N12+N87    5 15.0 25.0          3          1
+ 4     N1+N3+N12+N76    4  8.0 11.0          4          0
+ 5 N1+N3+N12+N76+N87    4  7.0 12.0          4          0
+
+best SA by k (min over m):
+ k  m_key      lcc                          set
+ 3      3 0.572727                   N1 N12 N87
+ 4      4 0.472727                N1 N3 N12 N76
+ 5      4 0.372727             N1 N3 N8 N12 N76
+ 6      4 0.236364         N1 N3 N8 N12 N87 N89
+ 7      5 0.109091     N1 N3 N8 N12 N41 N76 N87
+ 8      5 0.109091 N1 N3 N8 N12 N16 N41 N76 N87
+
+phase dismantling:
+  phase  n  degree_centralization  k50_uncon  k50_nonkey  premium_50 first_nonkey  first_nonkey_local_degree_rank
+ phase1 15               0.791209          1           6    6.000000          N89                               5
+ phase2 24               0.790514          1           9    9.000000          N89                               2
+ phase3 33               0.785282          2          14    7.000000           N5                              14
+ phase4 33               0.668347          2          11    5.500000          N89                               4
+ phase5 32               0.673118          1          12   12.000000          N89                               5
+ phase6 27               0.603077          3          14    4.666667           N4                              19
+ phase7 36               0.643697          1          12   12.000000           N4                              19
+ phase8 42               0.441463          3          14    4.666667           N2                               6
+ phase9 34               0.270833          4          13    3.250000          N85                               8
+phase10 42               0.271951          1           3    3.000000          N37                               3
+phase11 41               0.251282          1           1    1.000000          N41                               2
+
+null premium_50: mean 6.92 sd 1.10 | CAVIAR 7.60
+
+Done. Results in D:\科大\作业\复杂系统分析\CAVIAR_criminal_network\explore_nonkey\results

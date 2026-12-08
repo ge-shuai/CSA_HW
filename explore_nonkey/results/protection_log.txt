@@ -1,0 +1,5 @@
+                     scheme  protected  k50  k20  k10                             first
+                 protect N1          1   12   40   51    N12 N87 N76 N8 N14 N37 N41 N89
+protect leaders {N1,N3,N12}          3   28   60   71   N87 N76 N79 N37 N41 N89 N82 N88
+                 protect K5          5   38   71   82 N37 N41 N89 N82 N81 N96 N103 N107
+    protect consensus Top10         10   46   79   90   N89 N41 N81 N103 N107 N2 N88 N4

@@ -1,0 +1,469 @@
+{
+  "n_nodes": 110,
+  "n_edges": 205,
+  "key5": [
+    1,
+    3,
+    12,
+    76,
+    87
+  ],
+  "key_tier2": [
+    8,
+    9,
+    14,
+    37,
+    41,
+    82,
+    83,
+    85,
+    86,
+    89
+  ],
+  "greedy_all_order": [
+    1,
+    12,
+    87,
+    3,
+    76,
+    8,
+    41,
+    2,
+    83,
+    85,
+    82,
+    89,
+    37,
+    86,
+    78,
+    88,
+    4,
+    5,
+    90,
+    6
+  ],
+  "greedy_nonkey_order": [
+    37,
+    41,
+    89,
+    82,
+    81,
+    96,
+    103,
+    107,
+    2,
+    83,
+    85,
+    88,
+    4,
+    5,
+    90,
+    86,
+    6,
+    7,
+    8,
+    9
+  ],
+  "greedy_all_k": {
+    "k50": 5,
+    "k20": 7,
+    "k10": 12
+  },
+  "greedy_nonkey_k": {
+    "k50": 38,
+    "k20": 71,
+    "k10": 82
+  },
+  "greedy_nonkey_strict_k": {
+    "k50": 46,
+    "k20": 79,
+    "k10": 90
+  },
+  "premium_k50": 7.6,
+  "premium_k20": 10.142857142857142,
+  "lcc_at_5": {
+    "all": 0.39090909090909093,
+    "nonkey": 0.8545454545454545,
+    "random_nonkey_mean": 0.9503181818181845
+  },
+  "single_node_top": [
+    {
+      "label": "N1",
+      "lcc_drop": 0.2090909090909091,
+      "consensus_rank": 1
+    },
+    {
+      "label": "N12",
+      "lcc_drop": 0.12727272727272732,
+      "consensus_rank": 4
+    },
+    {
+      "label": "N87",
+      "lcc_drop": 0.054545454545454564,
+      "consensus_rank": 3
+    },
+    {
+      "label": "N76",
+      "lcc_drop": 0.036363636363636376,
+      "consensus_rank": 5
+    },
+    {
+      "label": "N37",
+      "lcc_drop": 0.036363636363636376,
+      "consensus_rank": 7
+    }
+  ],
+  "conditional_top": [
+    {
+      "label": "N8",
+      "conditional_lcc_drop": 0.09999999999999998,
+      "consensus_rank": 12,
+      "degree": 8,
+      "is_articulation": false
+    },
+    {
+      "label": "N78",
+      "conditional_lcc_drop": 0.04545454545454547,
+      "consensus_rank": 27,
+      "degree": 3,
+      "is_articulation": false
+    },
+    {
+      "label": "N82",
+      "conditional_lcc_drop": 0.036363636363636376,
+      "consensus_rank": 6,
+      "degree": 7,
+      "is_articulation": true
+    },
+    {
+      "label": "N89",
+      "conditional_lcc_drop": 0.036363636363636376,
+      "consensus_rank": 11,
+      "degree": 9,
+      "is_articulation": true
+    },
+    {
+      "label": "N14",
+      "conditional_lcc_drop": 0.036363636363636376,
+      "consensus_rank": 9,
+      "degree": 7,
+      "is_articulation": false
+    },
+    {
+      "label": "N79",
+      "conditional_lcc_drop": 0.036363636363636376,
+      "consensus_rank": 25,
+      "degree": 6,
+      "is_articulation": false
+    },
+    {
+      "label": "N37",
+      "conditional_lcc_drop": 0.036363636363636376,
+      "consensus_rank": 7,
+      "degree": 11,
+      "is_articulation": true
+    },
+    {
+      "label": "N88",
+      "conditional_lcc_drop": 0.027272727272727282,
+      "consensus_rank": 23,
+      "degree": 5,
+      "is_articulation": false
+    },
+    {
+      "label": "N41",
+      "conditional_lcc_drop": 0.027272727272727282,
+      "consensus_rank": 13,
+      "degree": 11,
+      "is_articulation": true
+    },
+    {
+      "label": "N2",
+      "conditional_lcc_drop": 0.018181818181818188,
+      "consensus_rank": 18,
+      "degree": 5,
+      "is_articulation": false
+    },
+    {
+      "label": "N5",
+      "conditional_lcc_drop": 0.018181818181818188,
+      "consensus_rank": 16,
+      "degree": 5,
+      "is_articulation": false
+    },
+    {
+      "label": "N6",
+      "conditional_lcc_drop": 0.018181818181818188,
+      "consensus_rank": 20,
+      "degree": 4,
+      "is_articulation": false
+    }
+  ],
+  "sa_best_by_k": [
+    {
+      "k": 3,
+      "lcc": 0.5727272727272728,
+      "set": "N1 N12 N87"
+    },
+    {
+      "k": 4,
+      "lcc": 0.4727272727272727,
+      "set": "N1 N3 N12 N76"
+    },
+    {
+      "k": 5,
+      "lcc": 0.37272727272727274,
+      "set": "N1 N3 N8 N12 N76"
+    },
+    {
+      "k": 6,
+      "lcc": 0.23636363636363636,
+      "set": "N1 N3 N8 N12 N87 N89"
+    },
+    {
+      "k": 7,
+      "lcc": 0.10909090909090909,
+      "set": "N1 N3 N8 N12 N41 N76 N87"
+    },
+    {
+      "k": 8,
+      "lcc": 0.10909090909090909,
+      "set": "N1 N3 N8 N12 N16 N41 N76 N87"
+    }
+  ],
+  "phase": [
+    {
+      "phase": "phase1",
+      "phase_idx": 1,
+      "n": 15,
+      "m": 18,
+      "lcc0": 1.0,
+      "degree_centralization": 0.7912087912087912,
+      "modularity": 0.2854938271604939,
+      "k50_uncon": 1,
+      "k50_nonkey": 6,
+      "k20_uncon": 2,
+      "k20_nonkey": 10,
+      "premium_50": 6.0,
+      "premium_20": 5.0,
+      "first_nonkey": "N89",
+      "first_nonkey_local_degree_rank": 5,
+      "keys_present": "N1 N3",
+      "uncon_head": "N1 N88 N83 N4 N89 N85",
+      "nonkey_head": "N89 N4 N83 N5 N88 N85"
+    },
+    {
+      "phase": "phase2",
+      "phase_idx": 2,
+      "n": 24,
+      "m": 28,
+      "lcc0": 1.0,
+      "degree_centralization": 0.7905138339920948,
+      "modularity": 0.3386479591836735,
+      "k50_uncon": 1,
+      "k50_nonkey": 9,
+      "k20_uncon": 2,
+      "k20_nonkey": 17,
+      "premium_50": 9.0,
+      "premium_20": 8.5,
+      "first_nonkey": "N89",
+      "first_nonkey_local_degree_rank": 2,
+      "keys_present": "N1 N3 N12 N76",
+      "uncon_head": "N1 N89 N83 N3 N88",
+      "nonkey_head": "N89 N83 N88 N5 N85 N90"
+    },
+    {
+      "phase": "phase3",
+      "phase_idx": 3,
+      "n": 33,
+      "m": 56,
+      "lcc0": 1.0,
+      "degree_centralization": 0.7852822580645161,
+      "modularity": 0.3413584183673469,
+      "k50_uncon": 2,
+      "k50_nonkey": 14,
+      "k20_uncon": 3,
+      "k20_nonkey": 24,
+      "premium_50": 7.0,
+      "premium_20": 8.0,
+      "first_nonkey": "N5",
+      "first_nonkey_local_degree_rank": 14,
+      "keys_present": "N1 N3 N12 N76",
+      "uncon_head": "N1 N3 N83 N4 N89 N5",
+      "nonkey_head": "N5 N9 N89 N83 N86 N48"
+    },
+    {
+      "phase": "phase4",
+      "phase_idx": 4,
+      "n": 33,
+      "m": 48,
+      "lcc0": 1.0,
+      "degree_centralization": 0.6683467741935484,
+      "modularity": 0.4038628472222222,
+      "k50_uncon": 2,
+      "k50_nonkey": 11,
+      "k20_uncon": 4,
+      "k20_nonkey": 21,
+      "premium_50": 5.5,
+      "premium_20": 5.25,
+      "first_nonkey": "N89",
+      "first_nonkey_local_degree_rank": 4,
+      "keys_present": "N1 N3 N12 N76",
+      "uncon_head": "N1 N3 N83 N89 N8",
+      "nonkey_head": "N89 N8 N107 N13 N4 N83"
+    },
+    {
+      "phase": "phase5",
+      "phase_idx": 5,
+      "n": 32,
+      "m": 39,
+      "lcc0": 1.0,
+      "degree_centralization": 0.6731182795698925,
+      "modularity": 0.4079552925706772,
+      "k50_uncon": 1,
+      "k50_nonkey": 12,
+      "k20_uncon": 2,
+      "k20_nonkey": 22,
+      "premium_50": 12.0,
+      "premium_20": 11.0,
+      "first_nonkey": "N89",
+      "first_nonkey_local_degree_rank": 5,
+      "keys_present": "N1 N3 N12 N76",
+      "uncon_head": "N1 N12 N3",
+      "nonkey_head": "N89 N83 N85 N31 N4 N5"
+    },
+    {
+      "phase": "phase6",
+      "phase_idx": 6,
+      "n": 27,
+      "m": 47,
+      "lcc0": 1.0,
+      "degree_centralization": 0.6030769230769231,
+      "modularity": 0.28451788139429607,
+      "k50_uncon": 3,
+      "k50_nonkey": 14,
+      "k20_uncon": 4,
+      "k20_nonkey": 22,
+      "premium_50": 4.666666666666667,
+      "premium_20": 5.5,
+      "first_nonkey": "N4",
+      "first_nonkey_local_degree_rank": 19,
+      "keys_present": "N1 N3 N12 N76 N87",
+      "uncon_head": "N1 N12 N3 N85 N76",
+      "nonkey_head": "N4 N83 N5 N85 N2 N6"
+    },
+    {
+      "phase": "phase7",
+      "phase_idx": 7,
+      "n": 36,
+      "m": 49,
+      "lcc0": 0.8333333333333334,
+      "degree_centralization": 0.6436974789915967,
+      "modularity": 0.45460224906289043,
+      "k50_uncon": 1,
+      "k50_nonkey": 12,
+      "k20_uncon": 2,
+      "k20_nonkey": 23,
+      "premium_50": 12.0,
+      "premium_20": 11.5,
+      "first_nonkey": "N4",
+      "first_nonkey_local_degree_rank": 19,
+      "keys_present": "N1 N3 N12 N76 N87",
+      "uncon_head": "N1 N3 N4 N83 N5 N88",
+      "nonkey_head": "N4 N83 N5 N88 N85 N62"
+    },
+    {
+      "phase": "phase8",
+      "phase_idx": 8,
+      "n": 42,
+      "m": 58,
+      "lcc0": 1.0,
+      "degree_centralization": 0.44146341463414634,
+      "modularity": 0.44545184304399527,
+      "k50_uncon": 3,
+      "k50_nonkey": 14,
+      "k20_uncon": 4,
+      "k20_nonkey": 24,
+      "premium_50": 4.666666666666667,
+      "premium_20": 6.0,
+      "first_nonkey": "N2",
+      "first_nonkey_local_degree_rank": 6,
+      "keys_present": "N1 N3 N12 N76 N87",
+      "uncon_head": "N12 N1 N3 N87 N76",
+      "nonkey_head": "N2 N11 N4 N83 N85 N86"
+    },
+    {
+      "phase": "phase9",
+      "phase_idx": 9,
+      "n": 34,
+      "m": 44,
+      "lcc0": 1.0,
+      "degree_centralization": 0.2708333333333333,
+      "modularity": 0.48992768595041325,
+      "k50_uncon": 4,
+      "k50_nonkey": 13,
+      "k20_uncon": 4,
+      "k20_nonkey": 24,
+      "premium_50": 3.25,
+      "premium_20": 6.0,
+      "first_nonkey": "N85",
+      "first_nonkey_local_degree_rank": 8,
+      "keys_present": "N1 N3 N12 N76 N87",
+      "uncon_head": "N12 N87 N1 N3 N7 N89",
+      "nonkey_head": "N85 N82 N79 N96 N89 N83"
+    },
+    {
+      "phase": "phase10",
+      "phase_idx": 10,
+      "n": 42,
+      "m": 50,
+      "lcc0": 0.7380952380952381,
+      "degree_centralization": 0.27195121951219514,
+      "modularity": 0.591,
+      "k50_uncon": 1,
+      "k50_nonkey": 3,
+      "k20_uncon": 4,
+      "k20_nonkey": 16,
+      "premium_50": 3.0,
+      "premium_20": 4.0,
+      "first_nonkey": "N37",
+      "first_nonkey_local_degree_rank": 3,
+      "keys_present": "N1 N3 N12 N76 N87",
+      "uncon_head": "N1 N87 N82 N12 N37 N85",
+      "nonkey_head": "N37 N82 N83 N8 N71 N4"
+    },
+    {
+      "phase": "phase11",
+      "phase_idx": 11,
+      "n": 41,
+      "m": 50,
+      "lcc0": 0.9512195121951219,
+      "degree_centralization": 0.2512820512820513,
+      "modularity": 0.6168,
+      "k50_uncon": 1,
+      "k50_nonkey": 1,
+      "k20_uncon": 4,
+      "k20_nonkey": 10,
+      "premium_50": 1.0,
+      "premium_20": 2.5,
+      "first_nonkey": "N41",
+      "first_nonkey_local_degree_rank": 2,
+      "keys_present": "N1 N3 N12 N76 N87",
+      "uncon_head": "N41 N76 N12 N1 N82 N78",
+      "nonkey_head": "N41 N82 N13 N83 N88 N14"
+    }
+  ],
+  "null_premium_mean": 6.924166666666667,
+  "null_premium_sd": 1.0961318884874505,
+  "community_sizes": [
+    28,
+    20,
+    19,
+    14,
+    11,
+    9,
+    5,
+    4
+  ],
+  "degree_centralization": 0.5258239891267414
+}
